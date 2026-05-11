@@ -1,0 +1,267 @@
+{
+    "metrics": {
+        "accuracy": 0.16666666666666666,
+        "FAR": 1.0,
+        "FRR": 0.8,
+        "GAR": 0.19999999999999996,
+        "TP": 6,
+        "FP": 6,
+        "FN": 24,
+        "TN": 0,
+        "total": 36
+    },
+    "results": [
+        {
+            "type": "genuine",
+            "true": "person_2",
+            "pred": "person_2",
+            "face_score": 1.0,
+            "voice_score": 1.0
+        },
+        {
+            "type": "genuine",
+            "true": "person_2",
+            "pred": "person_2",
+            "face_score": 1.0,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_face",
+            "true": "person_2",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_face",
+            "true": "person_2",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_face",
+            "true": "person_2",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_face",
+            "true": "person_2",
+            "pred": null,
+            "face_score": 1.0000001192092896,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_face",
+            "true": "person_2",
+            "pred": null,
+            "face_score": 1.0000001192092896,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_voice",
+            "true": "person_2",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "imposter_voice",
+            "true": "person_2",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "full_imposter",
+            "true": "person_2",
+            "pred": "kriti",
+            "face_score": 1.0,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "full_imposter",
+            "true": "person_2",
+            "pred": "kriti",
+            "face_score": 1.0,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "full_imposter",
+            "true": "person_2",
+            "pred": "kriti",
+            "face_score": 1.0000001192092896,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "full_imposter",
+            "true": "person_2",
+            "pred": "kriti",
+            "face_score": 1.0000001192092896,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "imposter_face",
+            "true": "person_2",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_face",
+            "true": "person_2",
+            "pred": null,
+            "face_score": 1.0000001192092896,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_face",
+            "true": "person_2",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_face",
+            "true": "person_2",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_face",
+            "true": "person_2",
+            "pred": null,
+            "face_score": 1.0000001192092896,
+            "voice_score": 1.0
+        },
+        {
+            "type": "genuine",
+            "true": "kriti",
+            "pred": "kriti",
+            "face_score": 1.0,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "genuine",
+            "true": "kriti",
+            "pred": "kriti",
+            "face_score": 1.0,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "genuine",
+            "true": "kriti",
+            "pred": "kriti",
+            "face_score": 1.0000001192092896,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "genuine",
+            "true": "kriti",
+            "pred": "kriti",
+            "face_score": 1.0000001192092896,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "imposter_face",
+            "true": "kriti",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "imposter_face",
+            "true": "kriti",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "imposter_voice",
+            "true": "kriti",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_voice",
+            "true": "kriti",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_voice",
+            "true": "kriti",
+            "pred": null,
+            "face_score": 1.0000001192092896,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_voice",
+            "true": "kriti",
+            "pred": null,
+            "face_score": 1.0000001192092896,
+            "voice_score": 1.0
+        },
+        {
+            "type": "full_imposter",
+            "true": "kriti",
+            "pred": "person_2",
+            "face_score": 1.0,
+            "voice_score": 1.0
+        },
+        {
+            "type": "full_imposter",
+            "true": "kriti",
+            "pred": "person_2",
+            "face_score": 1.0,
+            "voice_score": 1.0
+        },
+        {
+            "type": "imposter_face",
+            "true": "kriti",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "imposter_face",
+            "true": "kriti",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "imposter_face",
+            "true": "kriti",
+            "pred": null,
+            "face_score": 1.0000001192092896,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "imposter_face",
+            "true": "kriti",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "imposter_face",
+            "true": "kriti",
+            "pred": null,
+            "face_score": 1.0,
+            "voice_score": 1.000000238418579
+        },
+        {
+            "type": "imposter_face",
+            "true": "kriti",
+            "pred": null,
+            "face_score": 1.0000001192092896,
+            "voice_score": 1.000000238418579
+        }
+    ]
+}
